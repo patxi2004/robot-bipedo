@@ -76,3 +76,12 @@ constexpr float MASS_FOOT    = 0.05f;  // cada pierna
 constexpr unsigned long CONTROL_LOOP_MS = 10;   // 100 Hz
 constexpr unsigned long GAIT_LOOP_MS    = 20;   // 50 Hz
 constexpr unsigned long BLE_REPORT_MS   = 100;  // 10 Hz
+
+// ─── Umbrales de seguridad ─────────────────────────────────
+constexpr float FALL_PITCH_TH = 0.7854f;  // 45° en rad — caída
+constexpr float FALL_ROLL_TH  = 0.7854f;  // 45° en rad — caída lateral
+constexpr float BATT_LOW_V    = 6.4f;     // LiPo 2S (3.2 V/celda mínimo)
+
+// ─── Debug Serial ──────────────────────────────────────────
+//  1 = mensajes activos (desarrollo)   0 = silencio (producción)
+#define DEBUG_SERIAL 1
