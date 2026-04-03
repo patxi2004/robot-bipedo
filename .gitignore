@@ -1,0 +1,36 @@
+# Flutter / Dart
+app/build/
+app/.dart_tool/flutter_build/
+app/.dart_tool/extension_discovery/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.g.dart
+*.freezed.dart
+doc/api/
+.packages
+
+# Android generated
+app/android/.gradle/
+app/android/local.properties
+app/android/captures/
+app/android/**/GeneratedPluginRegistrant.java
+app/android/key.properties
+*.keystore
+*.jks
+
+# PlatformIO / ESP32
+esp32/.pio/
+esp32/.pioenvs/
+esp32/.piolibdeps/
+
+# IDE
+.idea/
+.vscode/settings.json
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
